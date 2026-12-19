@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atlas | AI Codebase Explorer</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script defer src="/app.js"></script>
+  <header>
+    <nav>
+      <strong><span>⌘</span> Atlas</strong> <small>CODEBASE EXPLORER</small>
+      <div id="status">Connecting…</div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">01 &nbsp; / &nbsp; REPOSITORY INSPECTOR</div>
+      <h1>Find your way through code.</h1>
+      <p id="note">
+        Explore a public GitHub project, its languages and where to start
+        reading.
+      </p>
+      <form>
+        <input
+          aria-label="Public GitHub repository"
+          placeholder="owner/repository or GitHub URL"
+          required
+          maxlength="180"
+          autocomplete="off"
+        /><button>Analyze ↗</button>
+      </form>
+      <div class="examples">
+        Try <button>expressjs/express</button><button>pallets/flask</button
+        ><button id="demo">Offline demo →</button>
+      </div>
+      <div role="status" id="message"></div>
+    </section>
+    <div class="grid">
+      <article id="result">
+        <h2>Inside a report</h2>
+        <p>
+          Get a project overview, a language breakdown by file count and a
+          reading list with links to source files.
+        </p>
+        <button class="link" id="preview">View a sample report →</button>
+      </article>
+      <aside>
+        <h2>Recent reports</h2>
+        <div id="history"></div>
+      </aside>
+    </div>
+    <footer>
+      ATLAS &nbsp; / &nbsp; Local workspace
+      <a href="/api/health">API status ↗</a>
+    </footer>
+  </main>
+</html>

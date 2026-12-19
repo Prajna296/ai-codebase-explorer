@@ -1,0 +1,82 @@
+{
+  "name": "expressjs/express",
+  "description": "Fast, unopinionated, minimalist web framework for node.",
+  "branch": "master",
+  "tree": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+  "stars": 69774,
+  "files": 203,
+  "truncated": false,
+  "languages": {
+    "JavaScript": 142,
+    "HTML": 8,
+    "CSS": 4
+  },
+  "samples": [
+    {
+      "path": "Readme.md",
+      "imports": [],
+      "language": "Documentation / config",
+      "symbols": []
+    },
+    {
+      "path": "package.json",
+      "imports": [],
+      "language": "Documentation / config",
+      "symbols": []
+    },
+    {
+      "path": "index.js",
+      "imports": [
+        "./lib/express"
+      ],
+      "language": "JavaScript",
+      "symbols": []
+    },
+    {
+      "path": "lib/view.js",
+      "imports": [
+        "debug",
+        "node:path",
+        "node:fs"
+      ],
+      "language": "JavaScript",
+      "symbols": [
+        "View",
+        "lookup"
+      ]
+    },
+    {
+      "path": "lib/utils.js",
+      "imports": [
+        "node:http",
+        "content-type",
+        "etag",
+        "mime-types",
+        "proxy-addr",
+        "qs"
+      ],
+      "language": "JavaScript",
+      "symbols": [
+        "acceptParams"
+      ]
+    },
+    {
+      "path": "lib/express.js",
+      "imports": [
+        "body-parser",
+        "node:events",
+        "merge-descriptors",
+        "./application",
+        "router",
+        "./request"
+      ],
+      "language": "JavaScript",
+      "symbols": [
+        "createApplication"
+      ]
+    }
+  ],
+  "mode": "local",
+  "model": "Extractive",
+  "summary": "Fast, unopinionated, minimalist web framework for node.\n\nMost common source languages by file count are JavaScript, HTML, CSS.\n\nImports in index.js include ./lib/express.\n\nStart with index.js."
+}
